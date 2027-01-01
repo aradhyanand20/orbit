@@ -1,0 +1,34 @@
+@'
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Python tooling
+.ruff_cache/
+.mypy_cache/
+
+# Local databases
+*.sqlite3
+*.db
+
+# IDE
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+'@ | Set-Content -Encoding utf8 .gitignore
