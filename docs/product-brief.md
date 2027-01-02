@@ -47,6 +47,12 @@ FR-07: Approved tasks are saved to the database.
 
 FR-08: Users can retrieve and manage their saved tasks.
 
+FR-09: ORBIT must preserve the original user-submitted
+note independently of extracted task proposals.
+
+FR-10: Users can reject an extracted task without
+modifying the original note or existing tasks.
+
 ## 5. Non-Functional Requirements
 
 NFR-01: Users cannot access another user's data.
